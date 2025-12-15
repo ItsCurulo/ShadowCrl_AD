@@ -1,0 +1,13 @@
+# .NET Core
+bin/
+obj/
+.vs/
+*.user
+*.lock.json
+*_i.c
+*_z.c
+*_i.h
+*_z.h
+*.meta
+*.sln
+TestResult.xml
