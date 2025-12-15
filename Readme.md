@@ -1,7 +1,7 @@
 # ShadowCrl_AD 💀
 > **Stealthy Active Directory Enumeration & Reconnaissance Tool**
 
-![ShadowCrl_AD Menu](img/menu.png)
+![ShadowCrl_AD Menu](img/menu.jpg)
 
 ## 📋 Description
 **ShadowCrl_AD** is a custom offensive security tool written in **C# (.NET)** designed to perform stealthy enumeration of Active Directory (AD) environments.
